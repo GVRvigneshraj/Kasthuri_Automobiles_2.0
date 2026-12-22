@@ -1,0 +1,6 @@
+{
+  "name": "Kasthuri Automobiles",
+  "description": "Enterprise wholesale automotive supplier specializing in premium radial tyres, AGM batteries, and precision vehicle accessories with an interactive 3D showroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
